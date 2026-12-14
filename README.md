@@ -7,6 +7,7 @@
 
 ### Mentoring and teaching
 - Instructor, Python for Data Science: Data Science Africa, Kampala (2026)
+- Technical mentor: AMLD Africa, Ben Guerir (2026)
 - Technical mentor: HackAI Morocco (2026), 100+ participants
 - Technical mentor: NASA Space Apps Challenge, UM6P (2025)
 
